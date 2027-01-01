@@ -133,7 +133,7 @@ Settings → Adlists → 粘贴 hosts.txt 或 adguard-dns-full.txt 的 URL → A
 
 **下载**：
 - Clash Verge Rev：<https://github.com/clash-verge-rev/clash-verge-rev/releases>
-- Mihomo Party：<https://github.com/mihomo-party-org/mihomo-party/releases>
+- Mihomo Party：<https://github.com/mihomo-party-org/clash-party/releases>
 
 **添加**（在订阅配置里加 `rule-providers`）：
 ```yaml
@@ -155,7 +155,7 @@ rules:
 > 进阶玩家用来做 DNS 分流，本项目只提供纯域名列表。
 
 **下载**：
-- SmartDNS：<https://github.com/pymumu/smartdns>
+- SmartDNS：<https://github.com/smartdns/smartdns>
 - mosdns：<https://github.com/IrineSistiana/mosdns>
 
 **添加**：用 `domains.txt`（每行一个域名的纯列表），按各自文档挂进黑名单。
